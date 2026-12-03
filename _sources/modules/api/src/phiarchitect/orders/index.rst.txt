@@ -1,0 +1,745 @@
+src.phiarchitect.orders
+=======================
+
+.. py:module:: src.phiarchitect.orders
+
+.. autoapi-nested-parse::
+
+   Classic architectural orders, drawing treatises, and exact parametric systems.
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/phiarchitect/orders/__main__/index
+   /modules/api/src/phiarchitect/orders/app/index
+   /modules/api/src/phiarchitect/orders/catalog/index
+   /modules/api/src/phiarchitect/orders/crosswalk/index
+   /modules/api/src/phiarchitect/orders/harvester/index
+   /modules/api/src/phiarchitect/orders/parametric/index
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.orders.DEFAULT_SHELF_PATH
+   src.phiarchitect.orders.BUILDING_CROSSWALK
+   src.phiarchitect.orders.CLASSICAL_MOLDINGS
+   src.phiarchitect.orders.MASTER_HEIGHT_MATRIX
+   src.phiarchitect.orders.VIGNOLA_CANON
+   src.phiarchitect.orders.__version__
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.phiarchitect.orders.DrawingPlateSpec
+   src.phiarchitect.orders.ImprintMeta
+   src.phiarchitect.orders.OrderWork
+   src.phiarchitect.orders.PillarSpec
+   src.phiarchitect.orders.ShelfCatalog
+   src.phiarchitect.orders.ClassificationMapping
+   src.phiarchitect.orders.MirrorRecord
+   src.phiarchitect.orders.ClassicalOrder
+   src.phiarchitect.orders.MoldingProfile
+   src.phiarchitect.orders.OrderDimensions
+   src.phiarchitect.orders.OrderProportions
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.orders.load_shelf
+   src.phiarchitect.orders.lookup_by_ifc
+   src.phiarchitect.orders.lookup_by_organ
+   src.phiarchitect.orders.harvest_work
+   src.phiarchitect.orders.load_provenance
+   src.phiarchitect.orders.plan_harvest
+   src.phiarchitect.orders.compute_order_dimensions
+   src.phiarchitect.orders.entasis_radius
+   src.phiarchitect.orders.export_order_spec
+   src.phiarchitect.orders.render_five_orders_svg
+
+
+Package Contents
+----------------
+
+.. py:data:: DEFAULT_SHELF_PATH
+
+.. py:class:: DrawingPlateSpec
+
+   Primary drawing plate, diagram, or table targeted for scriptorium capture.
+
+
+   .. py:attribute:: plate_id
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: capture_mode
+      :type:  str
+
+
+   .. py:attribute:: notes
+      :type:  str
+      :value: ''
+
+
+
+.. py:class:: ImprintMeta
+
+   Identity metadata for an organization's Orders shelf.
+
+
+   .. py:attribute:: org
+      :type:  str
+
+
+   .. py:attribute:: repo
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: subtitle
+      :type:  str
+
+
+   .. py:attribute:: domain
+      :type:  str
+
+
+   .. py:attribute:: protocol_version
+      :type:  str
+      :value: '1.0'
+
+
+
+.. py:class:: OrderWork
+
+   Catalog entry for a classic architectural treatise, standard, or order system.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: native_title
+      :type:  str
+
+
+   .. py:attribute:: author
+      :type:  str
+
+
+   .. py:attribute:: year
+      :type:  str
+
+
+   .. py:attribute:: pillar
+      :type:  str
+
+
+   .. py:attribute:: order_kind
+      :type:  str
+
+
+   .. py:attribute:: rights_status
+      :type:  str
+
+
+   .. py:attribute:: stage
+      :type:  str
+
+
+   .. py:attribute:: languages
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: archive_urls
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: drawing_plates
+      :type:  tuple[DrawingPlateSpec, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: parametric_target
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: cross_org_refs
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: notes
+      :type:  str
+      :value: ''
+
+
+
+   .. py:property:: harvestable
+      :type: bool
+
+
+      Return whether primary scans may be mirrored automatically under rights policy.
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize this work entry to a JSON-compatible dictionary.
+
+      :returns: Dictionary representation of the work record.
+
+
+
+.. py:class:: PillarSpec
+
+   Thematic pillar grouping related classic order treatises and standards.
+
+
+   .. py:attribute:: key
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: subtitle
+      :type:  str
+
+
+   .. py:attribute:: accent
+      :type:  str
+
+
+.. py:class:: ShelfCatalog
+
+   Complete typed catalog loaded from ``resources/shelf.json``.
+
+
+   .. py:attribute:: imprint
+      :type:  ImprintMeta
+
+
+   .. py:attribute:: pillars
+      :type:  dict[str, PillarSpec]
+
+
+   .. py:attribute:: stages
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: works
+      :type:  tuple[OrderWork, ...]
+      :value: ()
+
+
+
+   .. py:method:: by_pillar(pillar_key: str) -> tuple[OrderWork, ...]
+
+      Filter works belonging to a specific pillar key.
+
+      :param pillar_key: Canonical pillar slug from :attr:`pillars`.
+
+      :returns: Tuple of matching :class:`OrderWork` entries.
+
+
+
+   .. py:method:: get(slug: str) -> OrderWork | None
+
+      Look up a single work by its unique slug.
+
+      :param slug: Kebab-case work identifier.
+
+      :returns: Matching :class:`OrderWork`, or ``None`` if absent.
+
+
+
+   .. py:method:: all_plates() -> tuple[tuple[OrderWork, DrawingPlateSpec], ...]
+
+      Return every registered drawing plate paired with its parent work.
+
+      :returns: Tuple of ``(OrderWork, DrawingPlateSpec)`` pairs across the shelf.
+
+
+
+   .. py:method:: summary() -> dict[str, Any]
+
+      Compute machine-readable readiness and coverage metrics for the shelf.
+
+      :returns: Summary dictionary with work, plate, pillar, rights, and stage counts.
+
+
+
+.. py:function:: load_shelf(path: pathlib.Path = DEFAULT_SHELF_PATH) -> ShelfCatalog
+
+   Load and validate an Orders shelf manifest from JSON.
+
+   :param path: Filesystem path to ``shelf.json``.
+
+   :returns: Validated :class:`ShelfCatalog` instance.
+
+   :raises ValueError: If a work references an unknown pillar or lifecycle stage.
+
+
+.. py:data:: BUILDING_CROSSWALK
+   :type:  tuple[ClassificationMapping, ...]
+
+.. py:class:: ClassificationMapping
+
+   Alignment of an architectural domain across elemental, trade, faceted, and library orders.
+
+
+   .. py:attribute:: element_name
+      :type:  str
+
+
+   .. py:attribute:: uniformat
+      :type:  str
+
+
+   .. py:attribute:: masterformat
+      :type:  str
+
+
+   .. py:attribute:: ci_sfb
+      :type:  str
+
+
+   .. py:attribute:: omniclass_table_21
+      :type:  str
+
+
+   .. py:attribute:: ifc_class
+      :type:  str
+
+
+   .. py:attribute:: brand_6s_layer
+      :type:  str
+
+
+   .. py:attribute:: fabrica_trade
+      :type:  str
+
+
+   .. py:attribute:: holonica_organ
+      :type:  str
+
+
+   .. py:attribute:: lcc_call_class
+      :type:  str
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize this crosswalk record to a dictionary.
+
+      :returns: Dictionary representation of all aligned classification fields.
+
+
+
+.. py:function:: lookup_by_ifc(ifc_class: str) -> list[ClassificationMapping]
+
+   Return crosswalk entries matching a canonical buildingSMART IFC entity class.
+
+   :param ifc_class: Exact IFC entity name such as ``"IfcColumn"`` or ``"IfcWall"``.
+
+   :returns: List of matching :class:`ClassificationMapping` rows.
+
+
+.. py:function:: lookup_by_organ(organ_key: str) -> list[ClassificationMapping]
+
+   Return crosswalk entries aligned with a ``phiarchitect/holonica`` organ system.
+
+   :param organ_key: Organ identifier (e.g. ``"skeleton"``, ``"skin"``, ``"lungs"``).
+
+   :returns: List of matching :class:`ClassificationMapping` rows.
+
+
+.. py:class:: MirrorRecord
+
+   Verified download provenance entry persisted in ``resources/provenance.json``.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: url
+      :type:  str
+
+
+   .. py:attribute:: mirror_rel
+      :type:  str
+
+
+   .. py:attribute:: sha256
+      :type:  str
+
+
+   .. py:attribute:: size_bytes
+      :type:  int
+
+
+   .. py:attribute:: content_type
+      :type:  str
+
+
+   .. py:attribute:: fetched_utc
+      :type:  str
+
+
+.. py:function:: harvest_work(slug: str, shelf_path: pathlib.Path = DEFAULT_SHELF_PATH, mirror_dir: pathlib.Path = _DEFAULT_MIRROR_DIR, provenance_path: pathlib.Path = _DEFAULT_PROVENANCE_PATH, timeout_s: int = 30) -> list[MirrorRecord]
+
+   Download public-domain or open-standard archival sources for a work with SHA-256 tracking.
+
+   :param slug: Canonical work slug in ``shelf.json``.
+   :param shelf_path: Path to ``shelf.json``.
+   :param mirror_dir: Git-ignored mirror storage root.
+   :param provenance_path: Tracked JSON ledger path.
+   :param timeout_s: HTTP request timeout in seconds.
+
+   :returns: List of newly recorded :class:`MirrorRecord` items.
+
+   :raises ValueError: If the slug is unknown or not cleared for automated harvesting.
+
+
+.. py:function:: load_provenance(path: pathlib.Path = _DEFAULT_PROVENANCE_PATH) -> list[MirrorRecord]
+
+   Read verified mirror records from ``resources/provenance.json``.
+
+   :param path: Path to provenance ledger JSON.
+
+   :returns: List of recorded :class:`MirrorRecord` entries.
+
+
+.. py:function:: plan_harvest(shelf_path: pathlib.Path = DEFAULT_SHELF_PATH, slug: str | None = None) -> list[dict[str, object]]
+
+   Build an offline dry-run acquisition manifest respecting copyright policy.
+
+   :param shelf_path: Path to ``resources/shelf.json``.
+   :param slug: Optional single work slug filter.
+
+   :returns: List of harvest plan entries detailing allowed public-domain/open targets.
+
+
+.. py:data:: CLASSICAL_MOLDINGS
+   :type:  tuple[MoldingProfile, ...]
+
+.. py:data:: MASTER_HEIGHT_MATRIX
+   :type:  dict[str, dict[ClassicalOrder, fractions.Fraction]]
+
+.. py:data:: VIGNOLA_CANON
+   :type:  dict[ClassicalOrder, OrderProportions]
+
+.. py:class:: ClassicalOrder
+
+   Bases: :py:obj:`enum.StrEnum`
+
+
+   The five canonical classical orders codified by Serlio, Vignola, and Palladio.
+
+
+   .. py:attribute:: TUSCAN
+      :value: 'tuscan'
+
+
+
+   .. py:attribute:: DORIC
+      :value: 'doric'
+
+
+
+   .. py:attribute:: IONIC
+      :value: 'ionic'
+
+
+
+   .. py:attribute:: CORINTHIAN
+      :value: 'corinthian'
+
+
+
+   .. py:attribute:: COMPOSITE
+      :value: 'composite'
+
+
+
+.. py:class:: MoldingProfile
+
+   Parametric geometric specification of a canonical classical molding.
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: latin_greek_root
+      :type:  str
+
+
+   .. py:attribute:: curve_type
+      :type:  str
+
+
+   .. py:attribute:: projection_ratio
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: structural_role
+      :type:  str
+
+
+   .. py:attribute:: compass_rule
+      :type:  str
+
+
+.. py:class:: OrderDimensions
+
+   Scaled physical dimensions for a classical order at a chosen module ``M`` (in mm).
+
+
+   .. py:attribute:: order
+      :type:  ClassicalOrder
+
+
+   .. py:attribute:: module_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: pedestal_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: base_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: shaft_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: capital_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: architrave_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: frieze_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: cornice_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: lower_diameter_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: upper_diameter_mm
+      :type:  fractions.Fraction
+
+
+   .. py:property:: column_mm
+      :type: fractions.Fraction
+
+
+      Scaled column height in millimeters.
+
+
+   .. py:property:: entablature_mm
+      :type: fractions.Fraction
+
+
+      Scaled entablature height in millimeters.
+
+
+   .. py:property:: total_height_mm
+      :type: fractions.Fraction
+
+
+      Scaled complete order height in millimeters.
+
+
+.. py:class:: OrderProportions
+
+   Exact rational modular proportions of a Vignola classical order.
+
+   All vertical and radial measures are expressed in exact :class:`fractions.Fraction`
+   multiples of the module ``M`` (equal to the lower column shaft radius, so diameter ``D = 2M``).
+   Vignola's canonical structural law sets pedestal = ``1/3`` column height and
+   entablature = ``1/4`` column height (yielding a ``4 : 12 : 3`` cadence = 19 parts).
+
+
+   .. py:attribute:: order
+      :type:  ClassicalOrder
+
+
+   .. py:attribute:: parts_per_module
+      :type:  int
+
+
+   .. py:attribute:: pedestal_plinth
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: pedestal_dado
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: pedestal_cap
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_base
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_shaft
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_capital
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: entablature_architrave
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: entablature_frieze
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: entablature_cornice
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: upper_shaft_radius
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: intercolumniation_modules
+      :type:  fractions.Fraction
+
+
+   .. py:property:: pedestal_height
+      :type: fractions.Fraction
+
+
+      Total pedestal height in modules ``M``.
+
+
+   .. py:property:: column_height
+      :type: fractions.Fraction
+
+
+      Total column height (base + shaft + capital) in modules ``M``.
+
+
+   .. py:property:: entablature_height
+      :type: fractions.Fraction
+
+
+      Total entablature height (architrave + frieze + cornice) in modules ``M``.
+
+
+   .. py:property:: total_height
+      :type: fractions.Fraction
+
+
+      Combined pedestal + column + entablature height in modules ``M``.
+
+
+   .. py:property:: column_diameters
+      :type: fractions.Fraction
+
+
+      Column slenderness expressed in lower shaft diameters ``D = 2M``.
+
+
+.. py:function:: compute_order_dimensions(order: ClassicalOrder, module_mm: fractions.Fraction = Fraction(300, 1)) -> OrderDimensions
+
+   Scale a Vignola order to exact physical millimeter dimensions for a given module.
+
+   :param order: Canonical classical order enum value.
+   :param module_mm: Lower shaft radius ``M`` in millimeters (exact :class:`fractions.Fraction`).
+
+   :returns: Exact :class:`OrderDimensions` scaled to ``module_mm``.
+
+
+.. py:function:: entasis_radius(order: ClassicalOrder, height_fraction: fractions.Fraction) -> fractions.Fraction
+
+   Compute exact rational shaft radius at normalized height ``t`` in ``[0, 1]``.
+
+   Follows Vignola's canonical rule: the lower third of the shaft (``t <= 1/3``) rises
+   cylindrically at radius ``1M``; the upper two-thirds diminish smoothly along a
+   parabolic rational law from ``1M`` at ``t = 1/3`` to ``upper_shaft_radius`` at ``t = 1``.
+
+   :param order: Canonical classical order enum value.
+   :param height_fraction: Normalized elevation along the shaft, ``0 <= t <= 1``.
+
+   :returns: Exact shaft radius in modules ``M``.
+
+   :raises ValueError: If ``height_fraction`` lies outside ``[0, 1]``.
+
+
+.. py:function:: export_order_spec(order: ClassicalOrder, module_mm: fractions.Fraction = Fraction(300, 1)) -> dict[str, Any]
+
+   Export a deterministic IngeTrazo / BIM parameter descriptor for a classical order.
+
+   :param order: Canonical classical order enum value.
+   :param module_mm: Lower shaft radius in millimeters.
+
+   :returns: JSON-serializable specification with exact rational strings and millimeter values.
+
+
+.. py:function:: render_five_orders_svg(equal_module: bool = True) -> str
+
+   Render a standalone dark/light theme-safe SVG elevation of Vignola's Five Orders.
+
+   :param equal_module: When ``True``, all five orders share equal lower shaft radius ``M``
+                        so height grows from Tuscan (22-1/6 M) to Corinthian/Composite (31-2/3 M).
+                        When ``False``, all five normalize to equal total height.
+
+   :returns: XML-valid SVG document string.
+
+
+.. py:data:: __version__
+   :value: '0.1.0'
+
+

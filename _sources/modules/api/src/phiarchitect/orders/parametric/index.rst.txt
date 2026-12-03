@@ -1,0 +1,331 @@
+src.phiarchitect.orders.parametric
+==================================
+
+.. py:module:: src.phiarchitect.orders.parametric
+
+.. autoapi-nested-parse::
+
+   Exact-rational parametric classical architectural order engine (Vignola 1562 & comparative).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.orders.parametric.VIGNOLA_CANON
+   src.phiarchitect.orders.parametric.MASTER_HEIGHT_MATRIX
+   src.phiarchitect.orders.parametric.CLASSICAL_MOLDINGS
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.phiarchitect.orders.parametric.ClassicalOrder
+   src.phiarchitect.orders.parametric.MoldingProfile
+   src.phiarchitect.orders.parametric.OrderProportions
+   src.phiarchitect.orders.parametric.OrderDimensions
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.orders.parametric.compute_order_dimensions
+   src.phiarchitect.orders.parametric.entasis_radius
+   src.phiarchitect.orders.parametric.export_order_spec
+   src.phiarchitect.orders.parametric.render_five_orders_svg
+
+
+Module Contents
+---------------
+
+.. py:class:: ClassicalOrder
+
+   Bases: :py:obj:`enum.StrEnum`
+
+
+   The five canonical classical orders codified by Serlio, Vignola, and Palladio.
+
+
+   .. py:attribute:: TUSCAN
+      :value: 'tuscan'
+
+
+
+   .. py:attribute:: DORIC
+      :value: 'doric'
+
+
+
+   .. py:attribute:: IONIC
+      :value: 'ionic'
+
+
+
+   .. py:attribute:: CORINTHIAN
+      :value: 'corinthian'
+
+
+
+   .. py:attribute:: COMPOSITE
+      :value: 'composite'
+
+
+
+.. py:class:: MoldingProfile
+
+   Parametric geometric specification of a canonical classical molding.
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: latin_greek_root
+      :type:  str
+
+
+   .. py:attribute:: curve_type
+      :type:  str
+
+
+   .. py:attribute:: projection_ratio
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: structural_role
+      :type:  str
+
+
+   .. py:attribute:: compass_rule
+      :type:  str
+
+
+.. py:class:: OrderProportions
+
+   Exact rational modular proportions of a Vignola classical order.
+
+   All vertical and radial measures are expressed in exact :class:`fractions.Fraction`
+   multiples of the module ``M`` (equal to the lower column shaft radius, so diameter ``D = 2M``).
+   Vignola's canonical structural law sets pedestal = ``1/3`` column height and
+   entablature = ``1/4`` column height (yielding a ``4 : 12 : 3`` cadence = 19 parts).
+
+
+   .. py:attribute:: order
+      :type:  ClassicalOrder
+
+
+   .. py:attribute:: parts_per_module
+      :type:  int
+
+
+   .. py:attribute:: pedestal_plinth
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: pedestal_dado
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: pedestal_cap
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_base
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_shaft
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_capital
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: entablature_architrave
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: entablature_frieze
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: entablature_cornice
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: upper_shaft_radius
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: intercolumniation_modules
+      :type:  fractions.Fraction
+
+
+   .. py:property:: pedestal_height
+      :type: fractions.Fraction
+
+
+      Total pedestal height in modules ``M``.
+
+
+   .. py:property:: column_height
+      :type: fractions.Fraction
+
+
+      Total column height (base + shaft + capital) in modules ``M``.
+
+
+   .. py:property:: entablature_height
+      :type: fractions.Fraction
+
+
+      Total entablature height (architrave + frieze + cornice) in modules ``M``.
+
+
+   .. py:property:: total_height
+      :type: fractions.Fraction
+
+
+      Combined pedestal + column + entablature height in modules ``M``.
+
+
+   .. py:property:: column_diameters
+      :type: fractions.Fraction
+
+
+      Column slenderness expressed in lower shaft diameters ``D = 2M``.
+
+
+.. py:class:: OrderDimensions
+
+   Scaled physical dimensions for a classical order at a chosen module ``M`` (in mm).
+
+
+   .. py:attribute:: order
+      :type:  ClassicalOrder
+
+
+   .. py:attribute:: module_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: pedestal_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: base_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: shaft_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: capital_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: architrave_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: frieze_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: cornice_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: lower_diameter_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: upper_diameter_mm
+      :type:  fractions.Fraction
+
+
+   .. py:property:: column_mm
+      :type: fractions.Fraction
+
+
+      Scaled column height in millimeters.
+
+
+   .. py:property:: entablature_mm
+      :type: fractions.Fraction
+
+
+      Scaled entablature height in millimeters.
+
+
+   .. py:property:: total_height_mm
+      :type: fractions.Fraction
+
+
+      Scaled complete order height in millimeters.
+
+
+.. py:data:: VIGNOLA_CANON
+   :type:  dict[ClassicalOrder, OrderProportions]
+
+.. py:data:: MASTER_HEIGHT_MATRIX
+   :type:  dict[str, dict[ClassicalOrder, fractions.Fraction]]
+
+.. py:data:: CLASSICAL_MOLDINGS
+   :type:  tuple[MoldingProfile, ...]
+
+.. py:function:: compute_order_dimensions(order: ClassicalOrder, module_mm: fractions.Fraction = Fraction(300, 1)) -> OrderDimensions
+
+   Scale a Vignola order to exact physical millimeter dimensions for a given module.
+
+   :param order: Canonical classical order enum value.
+   :param module_mm: Lower shaft radius ``M`` in millimeters (exact :class:`fractions.Fraction`).
+
+   :returns: Exact :class:`OrderDimensions` scaled to ``module_mm``.
+
+
+.. py:function:: entasis_radius(order: ClassicalOrder, height_fraction: fractions.Fraction) -> fractions.Fraction
+
+   Compute exact rational shaft radius at normalized height ``t`` in ``[0, 1]``.
+
+   Follows Vignola's canonical rule: the lower third of the shaft (``t <= 1/3``) rises
+   cylindrically at radius ``1M``; the upper two-thirds diminish smoothly along a
+   parabolic rational law from ``1M`` at ``t = 1/3`` to ``upper_shaft_radius`` at ``t = 1``.
+
+   :param order: Canonical classical order enum value.
+   :param height_fraction: Normalized elevation along the shaft, ``0 <= t <= 1``.
+
+   :returns: Exact shaft radius in modules ``M``.
+
+   :raises ValueError: If ``height_fraction`` lies outside ``[0, 1]``.
+
+
+.. py:function:: export_order_spec(order: ClassicalOrder, module_mm: fractions.Fraction = Fraction(300, 1)) -> dict[str, Any]
+
+   Export a deterministic IngeTrazo / BIM parameter descriptor for a classical order.
+
+   :param order: Canonical classical order enum value.
+   :param module_mm: Lower shaft radius in millimeters.
+
+   :returns: JSON-serializable specification with exact rational strings and millimeter values.
+
+
+.. py:function:: render_five_orders_svg(equal_module: bool = True) -> str
+
+   Render a standalone dark/light theme-safe SVG elevation of Vignola's Five Orders.
+
+   :param equal_module: When ``True``, all five orders share equal lower shaft radius ``M``
+                        so height grows from Tuscan (22-1/6 M) to Corinthian/Composite (31-2/3 M).
+                        When ``False``, all five normalize to equal total height.
+
+   :returns: XML-valid SVG document string.
+
+

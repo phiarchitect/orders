@@ -1,0 +1,291 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "phiarchitect",
+    "org_name": "phi ARCHITECT",
+    "repo": "orders",
+    "repo_name": "orders",
+    "title": "Architectural Orders",
+    "base_url": "https://phiarchitect.github.io/orders",
+    "github_url": "https://github.com/phiarchitect/orders",
+    "emblem": "https://phiarchitect.github.io/orders/_static/logo.png"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://phiarchitect.github.io/orders/about/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "For two millennia, architectural knowledge has been transmitted through orders — graphic proportional canons (Vitruvius, Serlio, Vignola, Palladio, Perrault, Gibbs, Durand) and structured building classification & specification…",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "About"
+    },
+    "canon/index": {
+      "id": "canon/index",
+      "docname": "canon/index",
+      "type": "article",
+      "title": "Seed Canon & Plate Shelf",
+      "url": "https://phiarchitect.github.io/orders/canon/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "The authoritative machine-readable catalog lives in resources/shelf.json and is queryable via phiarchitect-orders shelf --json and phiarchitect-orders plates --json.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Seed Canon & Plate Shelf"
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://phiarchitect.github.io/orders/changelog.html",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Initialize phiarchitect.orders (code archetype): Classic architectural orders, drawing treatises, building classifications, and parametric proportional systems..",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "Connect",
+      "url": "https://phiarchitect.github.io/orders/connect.html",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Join the discussion, report issues, or contribute via GitHub:",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://phiarchitect.github.io/orders/demos/demo.html",
+      "kicker": "phi ARCHITECT • orders",
+      "description_source": "empty",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://phiarchitect.github.io/orders/demos/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://phiarchitect.github.io/orders/glossary.html",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Alberti’s governing principle of architectural harmony uniting number (numerus), proportional outline (finitio), and spatial arrangement (collocatio).",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Architectural Orders",
+      "url": "https://phiarchitect.github.io/orders/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "phiarchitect/orders gathers the foundational architectural texts and building classification systems that prescribe how buildings are proportioned, drawn, specified, and assembled — from Vitruvius, Vignola, Palladio, and Durand through…",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image": "https://phiarchitect.github.io/orders/_static/images/vignola_five_orders.svg",
+      "image_alt": "Vignola 1562 Five Classical Orders Parametric Elevation"
+    },
+    "log/26.337-000000/index": {
+      "id": "log/26.337-000000/index",
+      "docname": "log/26.337-000000/index",
+      "type": "log",
+      "title": "Initialize orders (code)",
+      "url": "https://phiarchitect.github.io/orders/log/26.337-000000/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Initialized phiarchitect.orders (code archetype) via clerk init: Classic architectural orders, drawing treatises, building classifications, and parametric proportional systems..",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Initialize orders (code)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.337-000000",
+        "tags": [
+          "init",
+          "code"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://phiarchitect.github.io/orders/log/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Chronological development and research log for phiarchitect.orders.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Log"
+    },
+    "modules/api/src/phiarchitect/orders/__main__/index": {
+      "id": "modules/api/src/phiarchitect/orders/__main__/index",
+      "docname": "modules/api/src/phiarchitect/orders/__main__/index",
+      "type": "article",
+      "title": "src.phiarchitect.orders.__main__",
+      "url": "https://phiarchitect.github.io/orders/modules/api/src/phiarchitect/orders/__main__/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Module execution entrypoint for python -m phiarchitect.orders.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "src.phiarchitect.orders.__main__"
+    },
+    "modules/api/src/phiarchitect/orders/app/index": {
+      "id": "modules/api/src/phiarchitect/orders/app/index",
+      "docname": "modules/api/src/phiarchitect/orders/app/index",
+      "type": "article",
+      "title": "src.phiarchitect.orders.app",
+      "url": "https://phiarchitect.github.io/orders/modules/api/src/phiarchitect/orders/app/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "CLI entrypoint for querying phiarchitect/orders shelf, crosswalks, and parametric models.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "src.phiarchitect.orders.app"
+    },
+    "modules/api/src/phiarchitect/orders/catalog/index": {
+      "id": "modules/api/src/phiarchitect/orders/catalog/index",
+      "docname": "modules/api/src/phiarchitect/orders/catalog/index",
+      "type": "article",
+      "title": "src.phiarchitect.orders.catalog",
+      "url": "https://phiarchitect.github.io/orders/modules/api/src/phiarchitect/orders/catalog/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Typed shelf catalog models and JSON loader for architectural orders.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "src.phiarchitect.orders.catalog"
+    },
+    "modules/api/src/phiarchitect/orders/crosswalk/index": {
+      "id": "modules/api/src/phiarchitect/orders/crosswalk/index",
+      "docname": "modules/api/src/phiarchitect/orders/crosswalk/index",
+      "type": "article",
+      "title": "src.phiarchitect.orders.crosswalk",
+      "url": "https://phiarchitect.github.io/orders/modules/api/src/phiarchitect/orders/crosswalk/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Crosswalk mapping architectural elements across classification orders and anchors.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "src.phiarchitect.orders.crosswalk"
+    },
+    "modules/api/src/phiarchitect/orders/harvester/index": {
+      "id": "modules/api/src/phiarchitect/orders/harvester/index",
+      "docname": "modules/api/src/phiarchitect/orders/harvester/index",
+      "type": "article",
+      "title": "src.phiarchitect.orders.harvester",
+      "url": "https://phiarchitect.github.io/orders/modules/api/src/phiarchitect/orders/harvester/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Rights-aware archival harvester and SHA-256 provenance ledger for Orders.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "src.phiarchitect.orders.harvester"
+    },
+    "modules/api/src/phiarchitect/orders/index": {
+      "id": "modules/api/src/phiarchitect/orders/index",
+      "docname": "modules/api/src/phiarchitect/orders/index",
+      "type": "article",
+      "title": "src.phiarchitect.orders",
+      "url": "https://phiarchitect.github.io/orders/modules/api/src/phiarchitect/orders/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Classic architectural orders, drawing treatises, and exact parametric systems.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "src.phiarchitect.orders"
+    },
+    "modules/api/src/phiarchitect/orders/parametric/index": {
+      "id": "modules/api/src/phiarchitect/orders/parametric/index",
+      "docname": "modules/api/src/phiarchitect/orders/parametric/index",
+      "type": "article",
+      "title": "src.phiarchitect.orders.parametric",
+      "url": "https://phiarchitect.github.io/orders/modules/api/src/phiarchitect/orders/parametric/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Exact-rational parametric classical architectural order engine (Vignola 1562 & comparative).",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "src.phiarchitect.orders.parametric"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://phiarchitect.github.io/orders/modules/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "API summary for phiarchitect.orders:",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Modules"
+    },
+    "process/index": {
+      "id": "process/index",
+      "docname": "process/index",
+      "type": "article",
+      "title": "Gathering, Drawing Capture & Parametric Process",
+      "url": "https://phiarchitect.github.io/orders/process/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Every organization’s orders repository (phiarchitect/orders, photon-platform/orders, and geometor/orders) follows one repeatable 6-stage Digital Scriptorium & Parametric Pipeline built on photon-platform/clerk and photon-platform/publish.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Gathering, Drawing Capture & Parametric Process"
+    },
+    "studies/index": {
+      "id": "studies/index",
+      "docname": "studies/index",
+      "type": "article",
+      "title": "Parametric Studies & Classification Crosswalk",
+      "url": "https://phiarchitect.github.io/orders/studies/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "In phiarchitect.orders.parametric, every measure of Vignola’s Regola delli cinque ordini d’architettura is encoded as an exact fractions.Fraction multiple of the lower shaft radius M (with lower diameter D = 2M). Across all five orders…",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image": "https://phiarchitect.github.io/orders/_static/images/vignola_five_orders.svg",
+      "image_alt": "Parametric Vignola Five Orders Elevation"
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://phiarchitect.github.io/orders/todos/",
+      "kicker": "phi ARCHITECT • orders",
+      "description_source": "empty",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "Usage",
+      "url": "https://phiarchitect.github.io/orders/usage/",
+      "kicker": "phi ARCHITECT • orders",
+      "description": "Run the orders command-line interface or verify the repository locally with uv on Python 3.13:",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Usage"
+    }
+  },
+  "labels": {}
+}

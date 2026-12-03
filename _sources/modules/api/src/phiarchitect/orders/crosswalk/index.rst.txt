@@ -1,0 +1,113 @@
+src.phiarchitect.orders.crosswalk
+=================================
+
+.. py:module:: src.phiarchitect.orders.crosswalk
+
+.. autoapi-nested-parse::
+
+   Crosswalk mapping architectural elements across classification orders and anchors.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.orders.crosswalk.BUILDING_CROSSWALK
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.phiarchitect.orders.crosswalk.ClassificationMapping
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.orders.crosswalk.lookup_by_ifc
+   src.phiarchitect.orders.crosswalk.lookup_by_organ
+
+
+Module Contents
+---------------
+
+.. py:class:: ClassificationMapping
+
+   Alignment of an architectural domain across elemental, trade, faceted, and library orders.
+
+
+   .. py:attribute:: element_name
+      :type:  str
+
+
+   .. py:attribute:: uniformat
+      :type:  str
+
+
+   .. py:attribute:: masterformat
+      :type:  str
+
+
+   .. py:attribute:: ci_sfb
+      :type:  str
+
+
+   .. py:attribute:: omniclass_table_21
+      :type:  str
+
+
+   .. py:attribute:: ifc_class
+      :type:  str
+
+
+   .. py:attribute:: brand_6s_layer
+      :type:  str
+
+
+   .. py:attribute:: fabrica_trade
+      :type:  str
+
+
+   .. py:attribute:: holonica_organ
+      :type:  str
+
+
+   .. py:attribute:: lcc_call_class
+      :type:  str
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize this crosswalk record to a dictionary.
+
+      :returns: Dictionary representation of all aligned classification fields.
+
+
+
+.. py:data:: BUILDING_CROSSWALK
+   :type:  tuple[ClassificationMapping, ...]
+
+.. py:function:: lookup_by_ifc(ifc_class: str) -> list[ClassificationMapping]
+
+   Return crosswalk entries matching a canonical buildingSMART IFC entity class.
+
+   :param ifc_class: Exact IFC entity name such as ``"IfcColumn"`` or ``"IfcWall"``.
+
+   :returns: List of matching :class:`ClassificationMapping` rows.
+
+
+.. py:function:: lookup_by_organ(organ_key: str) -> list[ClassificationMapping]
+
+   Return crosswalk entries aligned with a ``phiarchitect/holonica`` organ system.
+
+   :param organ_key: Organ identifier (e.g. ``"skeleton"``, ``"skin"``, ``"lungs"``).
+
+   :returns: List of matching :class:`ClassificationMapping` rows.
+
+
