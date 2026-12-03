@@ -1,0 +1,653 @@
+{
+  "imprint": {
+    "org": "phiarchitect",
+    "repo": "orders",
+    "title": "Architectural Orders",
+    "subtitle": "Classic Proportional Canons, Drawing Treatises, Building Classifications & Prescriptions",
+    "domain": "architecture",
+    "protocol_version": "1.0"
+  },
+  "pillars": {
+    "classical-orders": {
+      "title": "Classical Orders & Drawing Manuals",
+      "subtitle": "Proportional canons, column modules, entasis, and geometric molding plates from Vitruvius to Chambers",
+      "accent": "#b8860b"
+    },
+    "compositional-grammars": {
+      "title": "Compositional Grammars & Tectonics",
+      "subtitle": "Combinatorial architectural grids, tectonic elements, and systematic grammars of ornament",
+      "accent": "#8b3a3a"
+    },
+    "living-order-systems": {
+      "title": "Modern Order, Patterns & Shearing Layers",
+      "subtitle": "Anthropomorphic scales, structural levels, pattern languages, and time-layered buildings",
+      "accent": "#2e6f40"
+    },
+    "building-prescriptions": {
+      "title": "Building Classifications, Specs & Prescriptions",
+      "subtitle": "Faceted construction taxonomies (SfB, OmniClass, IFC), trade divisions, graphic standards, and urban ordinances",
+      "accent": "#2b5b84"
+    }
+  },
+  "stages": [
+    "stage_0_candidate",
+    "stage_1_cataloged",
+    "stage_2_mirrored",
+    "stage_3_folios_vetted",
+    "stage_4_codex_live",
+    "stage_5_parametric_modeled"
+  ],
+  "works": [
+    {
+      "slug": "vitruvius-de-architectura",
+      "title": "Ten Books on Architecture",
+      "native_title": "De Architectura Libri Decem",
+      "author": "Marcus Vitruvius Pollio",
+      "year": "c. 30–15 BCE",
+      "pillar": "classical-orders",
+      "order_kind": "proportional_canon",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["Latin", "English"],
+      "archive_urls": [
+        "https://archive.org/details/vitruviustenbook00vitruoft",
+        "https://www.e-rara.ch/zut/content/titleinfo/1490805"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "vitruvius-book3-ionic",
+          "title": "Ionic Volute & Column Proportions (Book III, Ch. 5)",
+          "capture_mode": "euclid_svg",
+          "notes": "Foundational definitions of ordinatio, dispositio, eurythmia, symmetria, decor, distributio."
+        },
+        {
+          "plate_id": "vitruvius-book4-doric-triglyph",
+          "title": "Doric Module, Triglyph & Metope Grid (Book IV, Ch. 3)",
+          "capture_mode": "euclid_svg",
+          "notes": "Modular subdivision of Doric temple front."
+        }
+      ],
+      "parametric_target": "Vitruvian intercolumniation ratios (Pycnostyle through Araeostyle) and Book III–IV modular tables.",
+      "cross_org_refs": ["phiarchitect/fabrica", "geometor/orders"],
+      "notes": "Source of the twin concepts fabrica et ratiocinatio anchoring phiarchitect/fabrica."
+    },
+    {
+      "slug": "alberti-de-re-aedificatoria",
+      "title": "On the Art of Building in Ten Books",
+      "native_title": "De re aedificatoria",
+      "author": "Leon Battista Alberti",
+      "year": "1485",
+      "pillar": "classical-orders",
+      "order_kind": "proportional_canon",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["Latin", "Italian", "English"],
+      "archive_urls": [
+        "https://archive.org/details/architectureofle00albe"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "alberti-concinnitas-ratios",
+          "title": "Musical Ratios & Concinnitas (Book IX, Ch. 5–6)",
+          "capture_mode": "euclid_svg",
+          "notes": "Connects arithmetic, geometric, and harmonic means to room proportions."
+        }
+      ],
+      "parametric_target": "Alberti harmonic room ratios and three-mean proportional generator.",
+      "cross_org_refs": ["geometor/orders", "geometor/nicomachus"],
+      "notes": "First Renaissance architectural treatise; defines concinnitas across numerus, finitio, and collocatio."
+    },
+    {
+      "slug": "serlio-regole-generali-book4",
+      "title": "General Rules of Architecture (Book IV: The Five Orders)",
+      "native_title": "Regole generali di architettura sopra le cinque maniere de gli edifici",
+      "author": "Sebastiano Serlio",
+      "year": "1537",
+      "pillar": "classical-orders",
+      "order_kind": "drawing_treatise",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["Italian", "English"],
+      "archive_urls": [
+        "https://www.e-rara.ch/zut/content/titleinfo/1289413",
+        "https://archive.org/details/gri_33125008229409"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "serlio-five-orders-lineup",
+          "title": "Comparative Woodcut Lineup of the Five Orders (Tuscan, Doric, Ionic, Corinthian, Composite)",
+          "capture_mode": "euclid_svg",
+          "notes": "First codification of all five canonical orders in one illustrated sequence."
+        }
+      ],
+      "parametric_target": "Serlio 6D/7D/8D/9D/10D column-diameter progression.",
+      "cross_org_refs": ["geometor/orders"],
+      "notes": "Established the illustrated handbook format where drawing plates govern prose."
+    },
+    {
+      "slug": "vignola-regola-cinque-ordini",
+      "title": "Canon of the Five Orders of Architecture",
+      "native_title": "Regola delli cinque ordini d'architettura",
+      "author": "Giacomo Barozzi da Vignola",
+      "year": "1562",
+      "pillar": "classical-orders",
+      "order_kind": "drawing_treatise",
+      "rights_status": "public_domain",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["Italian", "French", "English"],
+      "archive_urls": [
+        "https://archive.org/details/regoladellicinqu00vign",
+        "https://www.e-rara.ch/zut/content/titleinfo/3564844"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "vignola-plate-02-tuscan",
+          "title": "Plate II–V: Tuscan Order Modular Elevation & Details (12-part Module)",
+          "capture_mode": "euclid_svg",
+          "notes": "PILOT PLATE: 14M column, 4-2/3M pedestal, 3-1/2M entablature."
+        },
+        {
+          "plate_id": "vignola-plate-06-doric",
+          "title": "Plate VI–XIII: Doric Order Denticular & Mutule Variants",
+          "capture_mode": "euclid_svg",
+          "notes": "16M column, 5-1/3M pedestal, 4M entablature."
+        },
+        {
+          "plate_id": "vignola-plate-14-ionic",
+          "title": "Plate XIV–XX: Ionic Order & Volute Construction (18-part Module)",
+          "capture_mode": "euclid_svg",
+          "notes": "18M column, 6M pedestal, 4-1/2M entablature."
+        },
+        {
+          "plate_id": "vignola-plate-21-corinthian",
+          "title": "Plate XXI–XXVII: Corinthian Order Elevation & Capital Geometry",
+          "capture_mode": "euclid_svg",
+          "notes": "20M column, 6-2/3M pedestal, 5M entablature."
+        },
+        {
+          "plate_id": "vignola-plate-28-composite",
+          "title": "Plate XXVIII–XXXI: Composite Order & Entasis Construction",
+          "capture_mode": "euclid_svg",
+          "notes": "20M column with Vignola's geometric entasis diminution curve."
+        }
+      ],
+      "parametric_target": "Complete exact-rational Vignola Five Orders engine (1:3 pedestal, 1:4 entablature, 12/18-part subdivisions, moldings, SVG elevations & IngeTrazo 3D parameters).",
+      "cross_org_refs": ["phiarchitect/fabrica", "geometor/orders"],
+      "notes": "Architectural Pilot #1: pure modular copperplate treatise — minimal text, maximum geometric precision."
+    },
+    {
+      "slug": "palladio-quattro-libri",
+      "title": "The Four Books of Architecture",
+      "native_title": "I quattro libri dell'architettura",
+      "author": "Andrea Palladio",
+      "year": "1570",
+      "pillar": "classical-orders",
+      "order_kind": "drawing_treatise",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["Italian", "English"],
+      "archive_urls": [
+        "https://archive.org/details/iquattrolibridel00pall_0",
+        "https://www.e-rara.ch/zut/content/titleinfo/1289457"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "palladio-book1-orders",
+          "title": "Book I, Ch. 12–18: Measured Woodcuts of the Five Orders",
+          "capture_mode": "euclid_svg",
+          "notes": "Exact Vicentine foot / module annotations alongside woodcut sections."
+        },
+        {
+          "plate_id": "palladio-book1-ch21-rooms",
+          "title": "Book I, Ch. 21: Seven Most Beautiful Room Proportions",
+          "capture_mode": "euclid_svg",
+          "notes": "Circle, square, 1:sqrt(2), 3:4, 2:3, 3:5, 1:2 — links directly to geometor/orders."
+        }
+      ],
+      "parametric_target": "Palladian Book I order ratios and seven canonical room proportion generator.",
+      "cross_org_refs": ["geometor/orders", "phiarchitect/fabrica"],
+      "notes": "Unites measured architectural drawing plates with harmonic room geometry."
+    },
+    {
+      "slug": "scamozzi-idea-architettura",
+      "title": "The Idea of a Universal Architecture",
+      "native_title": "L'idea della architettura universale",
+      "author": "Vincenzo Scamozzi",
+      "year": "1615",
+      "pillar": "classical-orders",
+      "order_kind": "drawing_treatise",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["Italian"],
+      "archive_urls": [
+        "https://archive.org/details/lideadellaarchit00scam"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "scamozzi-book6-orders",
+          "title": "Book VI: Comparative Tabular Canon of the Five Orders",
+          "capture_mode": "euclid_svg",
+          "notes": "Codifies angular Ionic capital and systematic proportional tables."
+        }
+      ],
+      "parametric_target": "Scamozzi comparative modular table integrated into multi-master comparison engine.",
+      "cross_org_refs": ["geometor/orders"],
+      "notes": "Bridges late-Renaissance Italian theory to Northern European classicism."
+    },
+    {
+      "slug": "perrault-ordonnance",
+      "title": "Ordonnance for the Five Kinds of Columns after the Method of the Ancients",
+      "native_title": "Ordonnance des cinq espèces de colonnes selon la méthode des anciens",
+      "author": "Claude Perrault",
+      "year": "1683",
+      "pillar": "classical-orders",
+      "order_kind": "proportional_canon",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["French", "English"],
+      "archive_urls": [
+        "https://gallica.bnf.fr/ark:/12148/bpt6k856862",
+        "https://archive.org/details/treatiseoffiveor00perr"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "perrault-petit-module",
+          "title": "Petit Module Rationalized Arithmetic Progression Across Five Orders",
+          "capture_mode": "euclid_svg",
+          "notes": "Derives arithmetic mean proportions across antique monuments and Renaissance masters."
+        }
+      ],
+      "parametric_target": "Perrault petit-module (1/3 diameter) arithmetic progression comparator.",
+      "cross_org_refs": ["geometor/orders"],
+      "notes": "First comparative empirical synthesis of ancient and modern proportional orders."
+    },
+    {
+      "slug": "gibbs-rules-for-drawing",
+      "title": "Rules for Drawing the Several Parts of Architecture",
+      "native_title": "Rules for Drawing the Several Parts of Architecture",
+      "author": "James Gibbs",
+      "year": "1732",
+      "pillar": "classical-orders",
+      "order_kind": "drawing_treatise",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://archive.org/details/rulesfordrawings00gibb"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "gibbs-plate-01-moldings",
+          "title": "Plate I–IV: Compass Construction of Classical Moldings & Pedestals",
+          "capture_mode": "euclid_svg",
+          "notes": "Explicit geometric division rules eliminating fractional module tables."
+        }
+      ],
+      "parametric_target": "Gibbs geometric bisection/trisection drafting algorithm for molding profiles.",
+      "cross_org_refs": ["geometor/orders", "phiarchitect/fabrica"],
+      "notes": "Pure straightedge-and-compass graphic construction of the orders without decimal tables."
+    },
+    {
+      "slug": "chambers-civil-architecture",
+      "title": "A Treatise on Civil Architecture",
+      "native_title": "A Treatise on Civil Architecture",
+      "author": "Sir William Chambers",
+      "year": "1759",
+      "pillar": "classical-orders",
+      "order_kind": "drawing_treatise",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://archive.org/details/treatiseoncivila00cham"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "chambers-orders-plates",
+          "title": "Engraved Plates of Orders, Doors, Windows & Intercolumniations",
+          "capture_mode": "euclid_svg",
+          "notes": "Canonical British Palladian reference plates."
+        }
+      ],
+      "parametric_target": "Chambers column & aperture proportion table.",
+      "cross_org_refs": ["phiarchitect/fabrica"],
+      "notes": "Standard English-language reference canon for neoclassical detailing."
+    },
+    {
+      "slug": "durand-precis-architecture",
+      "title": "Précis of the Lectures on Architecture",
+      "native_title": "Précis des leçons d'architecture données à l'École Polytechnique",
+      "author": "Jean-Nicolas-Louis Durand",
+      "year": "1802–1805",
+      "pillar": "compositional-grammars",
+      "order_kind": "compositional_grammar",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["French", "English"],
+      "archive_urls": [
+        "https://gallica.bnf.fr/ark:/12148/bpt6k6566194q",
+        "https://archive.org/details/precisdesleconsd01dura"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "durand-combinatorial-grids",
+          "title": "Marche à suivre dans la composition: Orthogonal Axes & Modular Combinations",
+          "capture_mode": "euclid_svg",
+          "notes": "Proto-parametric generative matrix of architectural plans from axes and elements."
+        }
+      ],
+      "parametric_target": "Durand axial-grid combinatorial plan generator.",
+      "cross_org_refs": ["phiarchitect/fabrica", "photon-platform/orders"],
+      "notes": "Transforms classical architecture into an explicit combinatorial taxonomic grammar."
+    },
+    {
+      "slug": "semper-four-elements-der-stil",
+      "title": "The Four Elements of Architecture & Style in the Technical and Tectonic Arts",
+      "native_title": "Die vier Elemente der Baukunst / Der Stil",
+      "author": "Gottfried Semper",
+      "year": "1851–1863",
+      "pillar": "compositional-grammars",
+      "order_kind": "compositional_grammar",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["German", "English"],
+      "archive_urls": [
+        "https://archive.org/details/derstilindentec01semp"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "semper-four-elements-taxonomy",
+          "title": "Hearth, Mound, Frame/Roof, Enclosure — Four Technical Arts Matrix",
+          "capture_mode": "euclid_svg",
+          "notes": "Maps material craft (ceramics, masonry, carpentry, textiles) to spatial building parts."
+        }
+      ],
+      "parametric_target": "Semperian four-element tectonic taxonomy mapped to Holonica organ systems and CSI trades.",
+      "cross_org_refs": ["phiarchitect/holonica", "phiarchitect/fabrica"],
+      "notes": "Directly anticipates both functional elemental classification (UniFormat) and Holonica's physiology."
+    },
+    {
+      "slug": "jones-grammar-of-ornament",
+      "title": "The Grammar of Ornament",
+      "native_title": "The Grammar of Ornament",
+      "author": "Owen Jones",
+      "year": "1856",
+      "pillar": "compositional-grammars",
+      "order_kind": "compositional_grammar",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://archive.org/details/grammarofornamen00joneuoft"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "jones-37-propositions",
+          "title": "37 General Principles in the Arrangement of Form and Colour",
+          "capture_mode": "table_data",
+          "notes": "Explicit prescriptive grammar uniting geometric symmetry, proportion, and color."
+        },
+        {
+          "plate_id": "jones-geometric-plates",
+          "title": "Chromolithograph Symmetry Plates (Moresque, Greek, Egyptian)",
+          "capture_mode": "dark_plate",
+          "notes": "Visual atlas of wallpaper and frieze symmetry groups."
+        }
+      ],
+      "parametric_target": "37 formal design rules linked to geometor/orders symmetry groups.",
+      "cross_org_refs": ["geometor/orders"],
+      "notes": "Iconic 19th-century visual taxonomy of pattern grammars across world traditions."
+    },
+    {
+      "slug": "viollet-le-duc-entretiens",
+      "title": "Discourses on Architecture",
+      "native_title": "Entretiens sur l'architecture",
+      "author": "Eugène-Emmanuel Viollet-le-Duc",
+      "year": "1863–1872",
+      "pillar": "compositional-grammars",
+      "order_kind": "drawing_treatise",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["French", "English"],
+      "archive_urls": [
+        "https://archive.org/details/entretienssurlac01viol"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "viollet-triangulation-plates",
+          "title": "Geometric Triangulation & Structural Force-Path Diagrams",
+          "capture_mode": "euclid_svg",
+          "notes": "Structural rationalism uniting Gothic geometry and cast-iron assembly."
+        }
+      ],
+      "parametric_target": "Equilateral & Egyptian-triangle structural regulating-line overlays.",
+      "cross_org_refs": ["geometor/orders", "phiarchitect/fabrica"],
+      "notes": "Bridges geometric order to structural honesty and material load paths."
+    },
+    {
+      "slug": "le-corbusier-modulor",
+      "title": "The Modulor: A Harmonious Measure to the Human Scale",
+      "native_title": "Le Modulor",
+      "author": "Le Corbusier",
+      "year": "1948",
+      "pillar": "living-order-systems",
+      "order_kind": "proportional_canon",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_1_cataloged",
+      "languages": ["French", "English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "modulor-red-blue-series",
+          "title": "Red & Blue Fibonacci-Phi Proportional Series (Analytical Diagram)",
+          "capture_mode": "euclid_svg",
+          "notes": "Original generative recreation of the mathematical phi-series (no scan mirroring)."
+        }
+      ],
+      "parametric_target": "Exact symbolic Red/Blue phi-scale generator via geometor/orders.",
+      "cross_org_refs": ["geometor/orders", "geometor/divine"],
+      "notes": "20th-century anthropomorphic golden-ratio dimensioning system."
+    },
+    {
+      "slug": "habraken-supports-ordinary",
+      "title": "Supports & The Structure of the Ordinary",
+      "native_title": "De dragers en de mensen / The Structure of the Ordinary",
+      "author": "N. John Habraken",
+      "year": "1961 / 1998",
+      "pillar": "living-order-systems",
+      "order_kind": "systems_hierarchy",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_1_cataloged",
+      "languages": ["Dutch", "English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "habraken-levels-diagram",
+          "title": "Hierarchical Built-Environment Levels (Tissue → Support → Infill → Furniture)",
+          "capture_mode": "euclid_svg",
+          "notes": "Analytical diagram of physical, territorial, and cultural control hierarchies."
+        }
+      ],
+      "parametric_target": "Control-level hierarchy schema bridging urban tissue to interior infill.",
+      "cross_org_refs": ["phiarchitect/holonica", "photon-platform/orders"],
+      "notes": "Foundational theory of open building levels and nested architectural holarchies."
+    },
+    {
+      "slug": "alexander-nature-of-order",
+      "title": "Notes on the Synthesis of Form, A Pattern Language & The Nature of Order",
+      "native_title": "The Nature of Order (Books 1–4)",
+      "author": "Christopher Alexander",
+      "year": "1964 / 1977 / 2002",
+      "pillar": "living-order-systems",
+      "order_kind": "systems_hierarchy",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "alexander-15-properties-graph",
+          "title": "15 Fundamental Properties of Centers & Pattern-Language Semi-Lattice",
+          "capture_mode": "euclid_svg",
+          "notes": "Analytical graph contrasting semi-lattices against rigid trees (A City Is Not a Tree, 1965)."
+        }
+      ],
+      "parametric_target": "Semi-lattice pattern dependency model & 15-property structural audit checklist.",
+      "cross_org_refs": ["phiarchitect/holonica", "photon-platform/orders", "photon-platform/nelson"],
+      "notes": "Direct bridge between architectural order, semi-lattice information structures, and living morphogenesis."
+    },
+    {
+      "slug": "brand-how-buildings-learn",
+      "title": "How Buildings Learn: Shearing Layers of Change",
+      "native_title": "How Buildings Learn",
+      "author": "Stewart Brand (after Frank Duffy)",
+      "year": "1994",
+      "pillar": "living-order-systems",
+      "order_kind": "systems_hierarchy",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "brand-6s-shearing-layers",
+          "title": "Six S's Temporal Hierarchy (Site, Structure, Skin, Services, Space Plan, Stuff)",
+          "capture_mode": "euclid_svg",
+          "notes": "Time-rate decoupling diagram mapped directly to Holonica organs and UniFormat."
+        }
+      ],
+      "parametric_target": "6S lifecycle-rate taxonomy integrated into Building Classification Crosswalk.",
+      "cross_org_refs": ["phiarchitect/holonica", "phiarchitect/fabrica"],
+      "notes": "Orders buildings along time scales (eternal site to daily stuff)."
+    },
+    {
+      "slug": "sfb-cisbf-1947",
+      "title": "SfB & CI/SfB Construction Indexing System",
+      "native_title": "Samarbetskommittén för Byggnadsfrågor (SfB)",
+      "author": "Swedish Coordinating Committee for Building / RIBA",
+      "year": "1947 / 1961",
+      "pillar": "building-prescriptions",
+      "order_kind": "building_classification",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["Swedish", "English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "sfb-faceted-tables",
+          "title": "CI/SfB 5-Table Faceted Matrix (Table 0–4)",
+          "capture_mode": "table_data",
+          "notes": "First architectural classification adopting Ranganathan's faceted principle."
+        }
+      ],
+      "parametric_target": "SfB ↔ Ranganathan PMEST ↔ OmniClass ↔ UniFormat crosswalk engine.",
+      "cross_org_refs": ["photon-platform/orders", "phiarchitect/fabrica"],
+      "notes": "The historic bridge where library facet theory (Ranganathan) transformed architectural specification."
+    },
+    {
+      "slug": "csi-masterformat-uniformat",
+      "title": "CSI MasterFormat & ASTM UniFormat",
+      "native_title": "MasterFormat / UniFormat",
+      "author": "Construction Specifications Institute (CSI) & ASTM",
+      "year": "1963 / 1973–present",
+      "pillar": "building-prescriptions",
+      "order_kind": "building_classification",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://www.csiresources.org/standards/masterformat",
+        "https://www.csiresources.org/standards/uniformat"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "csi-work-vs-element-matrix",
+          "title": "MasterFormat Work-Results Divisions vs. UniFormat Elemental Hierarchy",
+          "capture_mode": "table_data",
+          "notes": "Contrasts trade-execution order with functional assembly order."
+        }
+      ],
+      "parametric_target": "Deterministic crosswalk mapping MasterFormat & UniFormat to fabrica.TradeDivision and IFC.",
+      "cross_org_refs": ["phiarchitect/fabrica", "photon-platform/orders"],
+      "notes": "Standard North American trade and elemental orders underlying phiarchitect/fabrica."
+    },
+    {
+      "slug": "iso-12006-omniclass-ifc",
+      "title": "ISO 12006-2, OmniClass & buildingSMART IFC",
+      "native_title": "ISO 12006-2 / OmniClass / ISO 16739 (IFC)",
+      "author": "ISO / OCCS / buildingSMART International",
+      "year": "2001–present",
+      "pillar": "building-prescriptions",
+      "order_kind": "building_classification",
+      "rights_status": "open_standard",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "ifc-spatial-hierarchy",
+          "title": "IFC Spatial Containment Tree (IfcProject → IfcSite → IfcBuilding → IfcBuildingStorey → IfcSpace)",
+          "capture_mode": "euclid_svg",
+          "notes": "Open semantic BIM hierarchy bridging directly to IngeTrazo."
+        }
+      ],
+      "parametric_target": "IFC spatial/element schema integrated into Building Classification Crosswalk and IngeTrazo exports.",
+      "cross_org_refs": ["phiarchitect/fabrica", "phi-WORKS/ingetrazo", "photon-platform/orders"],
+      "notes": "Open machine-readable architectural ontology unifying faceted tables with 3D BIM objects."
+    },
+    {
+      "slug": "leyes-de-indias-1573",
+      "title": "Laws of the Indies: Royal Ordinances for the Laying Out of New Towns",
+      "native_title": "Ordenanzas de descubrimiento, nueva población y pacificación de las Indias",
+      "author": "King Philip II of Spain (Council of the Indies)",
+      "year": "1573",
+      "pillar": "building-prescriptions",
+      "order_kind": "prescriptive_code",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["Spanish", "English"],
+      "archive_urls": [
+        "https://archive.org/details/cu31924020377052"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "leyes-indias-plaza-grid",
+          "title": "Ordinances 110–137: Plaza Mayor 2:3 Proportion, Wind-Oriented Streets & Civic Ring",
+          "capture_mode": "euclid_svg",
+          "notes": "Parametric urban prescription encoding climate orientation, 2:3 plaza ratios, and arcades."
+        }
+      ],
+      "parametric_target": "Parametric urban block & 2:3 Plaza Mayor generator from Ordinances 110–137.",
+      "cross_org_refs": ["phiarchitect/fabrica", "geometor/orders"],
+      "notes": "One of history's clearest algorithmic urban prescriptions, explicitly echoing Vitruvius Book I."
+    },
+    {
+      "slug": "mountangel-library-order",
+      "title": "Mount Angel Abbey Library — Architectural Fan & LCC Stack Order",
+      "native_title": "Mount Angel Abbey Library (Alvar Aalto, 1970)",
+      "author": "Alvar Aalto / phi ARCHITECT Reconstruction",
+      "year": "1970 / 2026",
+      "pillar": "building-prescriptions",
+      "order_kind": "drawing_treatise",
+      "rights_status": "open_standard",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://phiarchitect.github.io/mount_angel/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "mountangel-fan-lcc-map",
+          "title": "Radial Reading Fan, Daylight Curved Skylight & Library of Congress Stack Levels",
+          "capture_mode": "euclid_svg",
+          "notes": "Living bridge between physical library architecture (4 levels, Aalto birch stacks) and Library of Congress Classification."
+        }
+      ],
+      "parametric_target": "Cross-repo bridge linking Mount Angel 3D architectural levels to photon-platform/orders LCC shelf map.",
+      "cross_org_refs": ["phiarchitect/mountangel", "photon-platform/orders", "phiarchitect/fabrica"],
+      "notes": "Exemplifies how physical architectural order houses intellectual library classification (LCC)."
+    }
+  ]
+}
