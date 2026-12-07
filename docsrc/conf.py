@@ -40,6 +40,11 @@ for _key in list(intersphinx_mapping.keys()):  # noqa: F405
 
 for _name, _url, _inv in (
     (
+        "vignola",
+        "https://phiarchitect.github.io/vignola",
+        _WORKSPACE_ROOT / "vignola" / "docs" / "objects.inv",
+    ),
+    (
         "fabrica",
         "https://phiarchitect.github.io/fabrica",
         _WORKSPACE_ROOT / "fabrica" / "docs" / "objects.inv",

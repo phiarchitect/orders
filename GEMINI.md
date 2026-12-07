@@ -20,7 +20,18 @@ Classic architectural orders, drawing plate treatises, building classification s
 - `src/phiarchitect/orders/harvester.py` — Polite SHA-256 archival downloader writing raw public-domain / open-standard files into git-ignored `resources/mirror/` and tracked `resources/provenance.json`.
 - `src/phiarchitect/orders/parametric.py` — Exact-rational (`fractions.Fraction`) **Vignola (1562) Five Classical Orders** engine (`VIGNOLA_CANON`, `MASTER_HEIGHT_MATRIX`, `CLASSICAL_MOLDINGS`, `entasis_radius`, `export_order_spec`, `render_five_orders_svg`).
 - `src/phiarchitect/orders/crosswalk.py` — Building Classification Crosswalk (`BUILDING_CROSSWALK`) uniting UniFormat, CSI MasterFormat, CI/SfB, OmniClass, buildingSMART IFC, Stewart Brand 6S, `fabrica.TradeDivision`, `holonica.OrganSystem`, and Library of Congress `NA`/`TH` classes.
-- `docsrc/` — Sphinx Foundation portal documenting the 6-stage gathering & drawing-capture workflow (`docsrc/process/`), seed canon (`docsrc/canon/`), and parametric elevation/crosswalk studies (`docsrc/studies/`).
+- `docsrc/` — Sphinx Foundation portal documenting the 22-work architectural canon (`docsrc/canon/`), parametric elevation/crosswalk studies (`docsrc/studies/`), usage, and demos.
+
+### Six-Stage Orders Protocol v1.0 (Internal Workflow)
+
+| Stage | Status Tag | Tooling | Gate |
+| :--- | :--- | :--- | :--- |
+| 0. Discovery & Shelf Entry | `stage_1_cataloged` | `resources/shelf.json` + `catalog.py` | Record title, author, year, pillar, `rights_status`, archival URLs, drawing plates, and parametric objective. |
+| 1. Archival Mirroring | `stage_2_mirrored` | `harvester.py` / `clerk gather url` | Mirror PD & open-standard works into git-ignored `resources/mirror/<slug>/` with SHA-256 ledger in `resources/provenance.json`. |
+| 2. Folio Ingestion | `stage_2_mirrored` | `publish folio-ingest` + `publish folio-links --optimize-scans` | Render 300-DPI `<NNNN>.png` scans and classify folios/plates in `structure_map.json`. |
+| 3. Vision Transcription & Plates | `stage_3_folios_vetted` | Multimodal vision + `publish folio` | Never rely on PDF OCR; calibrate proportional diagrams as `.euclid-graphic` SVGs and artistic plates as `dark-plate` rasters. |
+| 4. Codex Compilation | `stage_4_codex_live` | `publish assemble` + `publish build` | Compile multi-track `:layout: book` codices where warranted. |
+| 5. Parametric Modeling | `stage_5_parametric_modeled` | `src/phiarchitect/orders/parametric.py` | Encode exact proportional laws, molding profiles, and crosswalks in Python 3.13. |
 
 ---
 
