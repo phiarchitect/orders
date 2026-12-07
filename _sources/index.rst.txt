@@ -8,6 +8,10 @@
 Architectural Orders
 ====================
 
+.. image:: _static/medallion.svg
+   :alt: Architectural Orders Medallion
+   :class: repo-medallion-hero
+
 .. include:: intro.rst
 
 .. figure:: _static/images/vignola_five_orders.svg
