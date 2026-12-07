@@ -19,8 +19,7 @@ Architectural Orders
 Core Pillars & Cross-Org Links
 ------------------------------
 
-- **Gathering & Drawing-Capture Process** (:doc:`process/index`) — Our repeatable 6-stage Digital Scriptorium workflow from rights-cleared archival harvesting to calibrated vector plates and parametric models.
-- **Seed Canon & Plate Registry** (:doc:`canon/index`) — 22 classic architectural treatises, pattern theories, and building classification standards with 29 targeted drawing plates.
+- **Architectural Orders Canon** (:doc:`canon/index`) — 22 classic architectural treatises, pattern theories, and building classification standards across four pillars.
 - **Parametric Order Studies & Crosswalks** (:doc:`studies/index`) — Exact-rational Vignola modular proportions, comparative multi-master column slenderness, eight classical molding profiles, and our unified Building Classification Crosswalk (UniFormat ↔ MasterFormat ↔ CI/SfB ↔ OmniClass ↔ IFC ↔ Holonica ↔ LCC).
 - **Cross-Org Orders Network** — Paired with `photon-platform/orders <https://photon-platform.github.io/orders>`_ (Library of Congress Classification, Dewey 1876, Otlet/UDC, Ranganathan PMEST, knowledge trees) and `geometor/orders <https://geometor.github.io/orders>`_ (exact symbolic SymPy proportional, polyhedral, and symmetry orders).
 
@@ -29,7 +28,6 @@ Core Pillars & Cross-Org Links
    :maxdepth: 2
 
    about/index
-   process/index
    canon/index
    studies/index
    usage/index

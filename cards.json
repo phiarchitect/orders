@@ -23,17 +23,69 @@
       "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
       "image_alt": "About"
     },
+    "canon/building-prescriptions": {
+      "id": "canon/building-prescriptions",
+      "docname": "canon/building-prescriptions",
+      "type": "canon",
+      "title": "Building Classifications & Prescriptions",
+      "url": "https://phiarchitect.github.io/orders/canon/building-prescriptions.html",
+      "kicker": "phi ARCHITECT • orders",
+      "hero_kicker": "Pillar IV · 5 Standards & Works",
+      "description": "Swedish SfB/CI-SfB faceted classification, CSI MasterFormat & ASTM UniFormat, ISO 12006-2 / OmniClass / buildingSMART IFC, Laws of the Indies (1573), and Mount Angel Abbey Library.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Building Classifications & Prescriptions"
+    },
+    "canon/classical-orders": {
+      "id": "canon/classical-orders",
+      "docname": "canon/classical-orders",
+      "type": "canon",
+      "title": "Classical Orders & Drawing Manuals",
+      "url": "https://phiarchitect.github.io/orders/canon/classical-orders.html",
+      "kicker": "phi ARCHITECT • orders",
+      "hero_kicker": "Pillar I · 9 Treatises",
+      "description": "From Vitruvius and Alberti to Serlio, Vignola (1562), Palladio, Scamozzi, Perrault, Gibbs, and Chambers — the nine canonical proportional drawing manuals.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Classical Orders & Drawing Manuals"
+    },
+    "canon/compositional-grammars": {
+      "id": "canon/compositional-grammars",
+      "docname": "canon/compositional-grammars",
+      "type": "canon",
+      "title": "Compositional Grammars & Tectonics",
+      "url": "https://phiarchitect.github.io/orders/canon/compositional-grammars.html",
+      "kicker": "phi ARCHITECT • orders",
+      "hero_kicker": "Pillar II · 4 Treatises",
+      "description": "Durand’s combinatorial orthogonal grids, Semper’s Four Elements of Architecture, Owen Jones’s Grammar of Ornament, and Viollet-le-Duc’s structural tectonics.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Compositional Grammars & Tectonics"
+    },
     "canon/index": {
       "id": "canon/index",
       "docname": "canon/index",
       "type": "article",
-      "title": "Seed Canon & Plate Shelf",
+      "title": "Architectural Orders Canon",
       "url": "https://phiarchitect.github.io/orders/canon/",
       "kicker": "phi ARCHITECT • orders",
-      "description": "The authoritative machine-readable catalog lives in resources/shelf.json and is queryable via phiarchitect-orders shelf --json and phiarchitect-orders plates --json.",
+      "description": "Twenty-two foundational works spanning classical proportional orders, nineteenth-century compositional grammars, living-system pattern theories, and modern building classification crosswalks.",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
-      "image_alt": "Seed Canon & Plate Shelf"
+      "image_alt": "Architectural Orders Canon"
+    },
+    "canon/living-order-systems": {
+      "id": "canon/living-order-systems",
+      "docname": "canon/living-order-systems",
+      "type": "canon",
+      "title": "Modern Order, Patterns & Shearing Layers",
+      "url": "https://phiarchitect.github.io/orders/canon/living-order-systems.html",
+      "kicker": "phi ARCHITECT • orders",
+      "hero_kicker": "Pillar III · 4 Works",
+      "description": "Le Corbusier’s Modulor, Habraken’s Supports & built-environment levels, Christopher Alexander’s Pattern Language & Nature of Order, and Stewart Brand’s 6S shearing layers.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
+      "image_alt": "Modern Order, Patterns & Shearing Layers"
     },
     "changelog": {
       "id": "changelog",
@@ -237,18 +289,6 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
       "image_alt": "Modules"
-    },
-    "process/index": {
-      "id": "process/index",
-      "docname": "process/index",
-      "type": "article",
-      "title": "Gathering, Drawing Capture & Parametric Process",
-      "url": "https://phiarchitect.github.io/orders/process/",
-      "kicker": "phi ARCHITECT • orders",
-      "description": "Every organization’s orders repository (phiarchitect/orders, photon-platform/orders, and geometor/orders) follows one repeatable 6-stage Digital Scriptorium & Parametric Pipeline built on photon-platform/clerk and photon-platform/publish.",
-      "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/orders/_static/logo.png",
-      "image_alt": "Gathering, Drawing Capture & Parametric Process"
     },
     "studies/index": {
       "id": "studies/index",
