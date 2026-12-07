@@ -47,10 +47,11 @@
       "pillar": "classical-orders",
       "order_kind": "proportional_canon",
       "rights_status": "public_domain",
-      "stage": "stage_1_cataloged",
-      "languages": ["Latin", "English"],
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["Latin", "Italian", "English"],
       "archive_urls": [
         "https://archive.org/details/vitruviustenbook00vitruoft",
+        "https://archive.org/details/McGillLibrary-rbsc_blackader_i-dieci-libri-dell-architeturra_NA2515V8151567-21033",
         "https://www.e-rara.ch/zut/content/titleinfo/1490805"
       ],
       "drawing_plates": [
@@ -58,18 +59,18 @@
           "plate_id": "vitruvius-book3-ionic",
           "title": "Ionic Volute & Column Proportions (Book III, Ch. 5)",
           "capture_mode": "euclid_svg",
-          "notes": "Foundational definitions of ordinatio, dispositio, eurythmia, symmetria, decor, distributio."
+          "notes": "Foundational definitions of ordinatio, dispositio, eurythmia, symmetria, decor, distributio; compared directly with Vignola in Warren plate p. 95."
         },
         {
           "plate_id": "vitruvius-book4-doric-triglyph",
           "title": "Doric Module, Triglyph & Metope Grid (Book IV, Ch. 3)",
           "capture_mode": "euclid_svg",
-          "notes": "Modular subdivision of Doric temple front."
+          "notes": "Exact 27 M / 42 M (diastyle) and 19.5 M / 29.5 M (systyle) Doric facade module sums."
         }
       ],
-      "parametric_target": "Vitruvian intercolumniation ratios (Pycnostyle through Araeostyle) and Book III–IV modular tables.",
-      "cross_org_refs": ["phiarchitect/fabrica", "geometor/orders"],
-      "notes": "Source of the twin concepts fabrica et ratiocinatio anchoring phiarchitect/fabrica."
+      "parametric_target": "Vitruvian intercolumniation ratios (Pycnostyle through Araeostyle), Book IV Doric modular engine, and watertight 3D IngeTrazo/FreeCAD temple porticos in phiarchitect/vitruvius.",
+      "cross_org_refs": ["phiarchitect/vitruvius", "phiarchitect/vignola", "phiarchitect/fabrica", "geometor/orders"],
+      "notes": "Captured as Digital Scriptorium Book Codex + 2D/3D parametric models in phiarchitect/vitruvius (100 folios, 17 dark plates, Books I, III & IV)."
     },
     {
       "slug": "alberti-de-re-aedificatoria",

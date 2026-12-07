@@ -19,6 +19,7 @@ Architectural Orders
 Core Pillars & Cross-Org Links
 ------------------------------
 
+- **Captured Architectural Book Codices** — Live standalone Digital Scriptorium codices paired with 2D/3D parametric models: `phiarchitect/vitruvius <https://phiarchitect.github.io/vitruvius/>`_ (*De Architectura*, Books I, III & IV) and `phiarchitect/vignola <https://phiarchitect.github.io/vignola/>`_ (*Regola delli cinque ordini*, 1562).
 - **Architectural Orders Canon** (:doc:`canon/index`) — 22 classic architectural treatises, pattern theories, and building classification standards across four pillars.
 - **Parametric Order Studies & Crosswalks** (:doc:`studies/index`) — Exact-rational Vignola modular proportions, comparative multi-master column slenderness, eight classical molding profiles, and our unified Building Classification Crosswalk (UniFormat ↔ MasterFormat ↔ CI/SfB ↔ OmniClass ↔ IFC ↔ Holonica ↔ LCC).
 - **Cross-Org Orders Network** — Paired with `photon-platform/orders <https://photon-platform.github.io/orders>`_ (Library of Congress Classification, Dewey 1876, Otlet/UDC, Ranganathan PMEST, knowledge trees) and `geometor/orders <https://geometor.github.io/orders>`_ (exact symbolic SymPy proportional, polyhedral, and symmetry orders).
