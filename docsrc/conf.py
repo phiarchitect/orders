@@ -50,6 +50,11 @@ for _name, _url, _inv in (
         _WORKSPACE_ROOT / "vignola" / "docs" / "objects.inv",
     ),
     (
+        "palladio",
+        "https://phiarchitect.github.io/palladio",
+        _WORKSPACE_ROOT / "palladio" / "docs" / "objects.inv",
+    ),
+    (
         "fabrica",
         "https://phiarchitect.github.io/fabrica",
         _WORKSPACE_ROOT / "fabrica" / "docs" / "objects.inv",

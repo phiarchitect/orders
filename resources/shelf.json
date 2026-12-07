@@ -186,9 +186,10 @@
       "pillar": "classical-orders",
       "order_kind": "drawing_treatise",
       "rights_status": "public_domain",
-      "stage": "stage_1_cataloged",
+      "stage": "stage_5_parametric_modeled",
       "languages": ["Italian", "English"],
       "archive_urls": [
+        "https://archive.org/details/qvattrolibridel00pall",
         "https://archive.org/details/iquattrolibridel00pall_0",
         "https://www.e-rara.ch/zut/content/titleinfo/1289457"
       ],
@@ -197,18 +198,24 @@
           "plate_id": "palladio-book1-orders",
           "title": "Book I, Ch. 12–18: Measured Woodcuts of the Five Orders",
           "capture_mode": "euclid_svg",
-          "notes": "Exact Vicentine foot / module annotations alongside woodcut sections."
+          "notes": "Exact 60-minute lower-diameter modules modeled in 2D and 45 watertight 3D components."
         },
         {
           "plate_id": "palladio-book1-ch21-rooms",
-          "title": "Book I, Ch. 21: Seven Most Beautiful Room Proportions",
+          "title": "Book I, Ch. 21–23: Seven Most Beautiful Room Proportions & Harmonic Means",
           "capture_mode": "euclid_svg",
-          "notes": "Circle, square, 1:sqrt(2), 3:4, 2:3, 3:5, 1:2 — links directly to geometor/orders."
+          "notes": "Circle, square, 1:sqrt(2), 3:4, 2:3, 3:5, 1:2 plus arithmetic, geometric, and harmonic vaulted heights — links directly to geometor/orders."
+        },
+        {
+          "plate_id": "palladio-monuments-3d",
+          "title": "Books II–IV: La Rotonda, Basilica Palladiana Serliana, Cismone Truss Bridge & Pantheon",
+          "capture_mode": "euclid_svg",
+          "notes": "27 individually watertight 3D solids (72 total across Five Orders & Four Monuments) with live WebGL2 explorer and IngeTrazo .igz projects."
         }
       ],
-      "parametric_target": "Palladian Book I order ratios and seven canonical room proportion generator.",
-      "cross_org_refs": ["geometor/orders", "phiarchitect/fabrica"],
-      "notes": "Unites measured architectural drawing plates with harmonic room geometry."
+      "parametric_target": "Palladian Five Orders (D = 60'), Book I Ch. 21/23 harmonic rooms, and 72-component watertight 3D studio (Five Orders + La Rotonda, Basilica Serliana, Cismone Bridge, Pantheon) in phiarchitect/palladio.",
+      "cross_org_refs": ["phiarchitect/palladio", "phiarchitect/vitruvius", "phiarchitect/vignola", "geometor/orders", "phiarchitect/fabrica"],
+      "notes": "Captured as Digital Scriptorium Book Codex + 72-component 3D studio in phiarchitect/palladio (81 archival folios, 50 dark woodcut plates, all Four Books of Venice 1570)."
     },
     {
       "slug": "scamozzi-idea-architettura",
